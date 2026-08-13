@@ -1,0 +1,29 @@
+*{margin: 0;padding: 0;};
+.head {text-align: center;margin: 10px 0;text-transform: uppercase;}
+input {width: 100%;height: 30px;border-radius: 4px;outline: none;border: none;padding: 4px;
+    background: #111;color: #fff;}
+input:focus {background: #000;scale: 1.1;}
+.prices input{width: 20%;margin-top: 10px;}
+#count{margin-top: 10px;}
+#category{margin-top: 10px;}
+#total {background: rgb(179, 49, 49);padding: 4px 2px;border-radius: 4px;}
+#total::before {content: "Total: ";}
+#submit {width: 100%;margin-top: 10px;height: 30px;border: none;cursor: pointer;background: #ac5acc;color: #fff;border-radius: 20px;transition: .5s;font-size: large;}
+#submit:hover {letter-spacing: 1px;background: #7d22a1;}
+#search{margin-top: 10px;}
+.btn-search {display: flex;justify-content: space-between;}
+#deleteall button {margin-left: 30%; width: 45%;margin-top: 10px;height: 30px;border: none;cursor: pointer;background: #ac5acc;color: #fff;border-radius: 20px;transition: .5s;font-size: large;}
+#deleteall button:hover {letter-spacing: 1px;background: #7d22a1;}
+#search-title{width: 45%;margin-top: 10px;height: 30px;border: none;cursor: pointer;background: #ac5acc;color: #fff;border-radius: 20px;transition: .5s;font-size: large;}
+#search-category{width: 45%;margin-top: 10px;height: 30px;border: none;cursor: pointer;background: #ac5acc;color: #fff;border-radius: 20px;transition: .5s;font-size: large;}
+#search-title:hover {letter-spacing: 1px;background: #7d22a1;}
+#search-category:hover {letter-spacing: 1px;background: #7d22a1;}
+table {width: 100%;margin-top: 20px;text-align: center;}
+table th {text-transform: uppercase;}
+table td {padding: 5px;}
+#update {border: none;cursor: pointer;background: #631b80;color: #fff;border-radius: 2px;
+    transition: .5s;font-size: 18px;width: 70%;height: 30px;margin-top: 10px;}
+#update:hover {background: #7d22a1;scale: 1.1;}
+#delete {border: none;cursor: pointer;background: #631b80;color: #fff;border-radius: 2px;
+    transition: .5s;font-size: 18px;width: 70%;height: 30px;margin-top: 10px;}
+#delete:hover {background: #7d22a1;scale: 1.1;}
